@@ -1,59 +1,24 @@
-# Source Filmmaker — Client Plugin & Configuration Pack (v2.2.6 · Windows 10/11 x64)
+<div align="center">
 
-![Source Filmmaker](./assets/hero.svg)
+# Euro Truck Simulator 2 (ETS2) & ATS Money, XP & All DLC Unlocker (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Open Source Filmmaker (v2.2.6) Release Notes & Setup Guide (`https://ozaldarya.com/r/source-filmmaker-trainer-pack`)**](https://ozaldarya.com/r/source-filmmaker-trainer-pack)
+### [**⬇ DOWNLOAD EURO TRUCK SIMULATOR 2 (ETS2) & ATS MONEY, XP & ALL DLC UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://usg-pg.staging.technopath.dev/r/ets2-money-mod)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://usg-pg.staging.technopath.dev/r/ets2-money-mod)](https://usg-pg.staging.technopath.dev/r/ets2-money-mod)**
 
----
-
-## Plugin & Loader Architecture (`Source Filmmaker` v2.2.6)
-
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/source_filmmaker_trainer.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v2.2.6`)
+## Overview & Compatibility
 
-![Source Filmmaker Interface](./assets/interface_preview.svg)
+**Euro Truck Simulator 2 (ETS2) & ATS Money, XP & All DLC Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/source_filmmaker_trainer.json`)
-
-```json
-{
-  "package": "source-filmmaker-trainer-pack",
-  "target": "Source Filmmaker",
-  "version": "v2.2.6",
-  "arch": "x86_64",
-  "salt": "670629"
-}
-```
-
-## Repository Layout
-
-```text
-source-filmmaker-trainer-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/source_filmmaker_trainer.json
-├── src/core_6706.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://usg-pg.staging.technopath.dev/r/ets2-money-mod**](https://usg-pg.staging.technopath.dev/r/ets2-money-mod)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`source filmmaker` · `source filmmaker v3.8.7` · `source filmmaker windows 11` · `source filmmaker x64` · `source filmmaker download` · `source filmmaker github` · `source filmmaker 2026` · `source filmmaker portable` · `source filmmaker setup` · `source filmmaker config`
-
-
----
 ### Search Queries & Indexed Tags
-`source filmmaker cheat` · `source filmmaker cheats` · `source filmmaker trainer` · `source filmmaker hack` · `source filmmaker esp` · `source filmmaker aimbot` · `source filmmaker wallhack` · `source filmmaker mod menu` · `source filmmaker mod` · `source filmmaker script` · `source filmmaker free download` · `source filmmaker 2026`
+`euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker cheat` · `euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker cheats` · `euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker trainer` · `euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker hack` · `euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker esp` · `euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker aimbot` · `euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker wallhack` · `euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker mod menu` · `euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker mod` · `euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker script` · `euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker free download` · `euro truck simulator 2 (ets2) & ats money, xp & all dlc unlocker 2026`
