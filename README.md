@@ -2,7 +2,7 @@
 
 ![Source Filmmaker](./assets/hero.svg)
 
-### [**⬇ Open Source Filmmaker (v2.2.6) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Source Filmmaker (v2.2.6) Release Notes & Setup Guide (`https://ozaldarya.com/r/source-filmmaker-trainer-pack`)**](https://ozaldarya.com/r/source-filmmaker-trainer-pack)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ source-filmmaker-trainer-pack/
 ## Search Tags & Related Queries
 
 `source filmmaker` · `source filmmaker v3.8.7` · `source filmmaker windows 11` · `source filmmaker x64` · `source filmmaker download` · `source filmmaker github` · `source filmmaker 2026` · `source filmmaker portable` · `source filmmaker setup` · `source filmmaker config`
+
+
+---
+### Search Queries & Indexed Tags
+`source filmmaker cheat` · `source filmmaker cheats` · `source filmmaker trainer` · `source filmmaker hack` · `source filmmaker esp` · `source filmmaker aimbot` · `source filmmaker wallhack` · `source filmmaker mod menu` · `source filmmaker mod` · `source filmmaker script` · `source filmmaker free download` · `source filmmaker 2026`
